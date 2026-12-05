@@ -1,0 +1,19 @@
+# Owned by CI: the deploy job rewrites repository and tag on every merge to main.
+image:
+  repository: ghcr.io/thaitruong06/placement-optimiser
+  tag: "0000000"
+containerPort: 8000
+probes:
+  path: /healthz
+resources:
+  requests: {cpu: 50m, memory: 128Mi}
+  limits: {cpu: 500m, memory: 512Mi}
+env:
+  - name: PORTAL_REPO
+    value: thaitruong06/NT548-config-repo
+  - name: GITHUB_TOKEN
+    valueFrom:
+      secretKeyRef:
+        name: portal-github
+        key: token
+        optional: true
