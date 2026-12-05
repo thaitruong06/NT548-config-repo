@@ -1,0 +1,8 @@
+# Created by the portal for service 'todos-api' (owner: team-dev).
+# The service team / its CI owns image.tag. Placement lives in envs/ and is written by the optimiser.
+image:
+  repository: ghcr.io/thaitruong06/todos-api
+  tag: "e2ccc12"
+containerPort: 8080
+probes:
+  path: /

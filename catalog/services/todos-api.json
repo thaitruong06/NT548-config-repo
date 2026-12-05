@@ -1,0 +1,15 @@
+{
+  "name": "todos-api",
+  "owner": "team-dev",
+  "slo_ms": 150,
+  "capacity": 120,
+  "mem_mi": 96,
+  "rps_per_active_user": 0.1,
+  "min_replicas": 2,
+  "image": {
+    "repository": "ghcr.io/thaitruong06/todos-api",
+    "tag": "e2ccc12"
+  },
+  "port": 8080,
+  "health_path": "/"
+}
