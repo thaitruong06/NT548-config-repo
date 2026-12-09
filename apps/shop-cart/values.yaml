@@ -1,8 +1,0 @@
-# Created by the portal for service 'shop-cart' (owner: team-dev).
-# The service team / its CI owns image.tag. Placement lives in envs/ and is written by the optimiser.
-image:
-  repository: ghcr.io/thaitruong06/shop-cart
-  tag: "8c5a98d"
-containerPort: 8080
-probes:
-  path: /healthz
